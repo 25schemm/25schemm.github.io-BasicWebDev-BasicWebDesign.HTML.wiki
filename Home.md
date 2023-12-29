@@ -1,10 +1,10 @@
 <!Doctype html>
-	<html lang = "en-us">
-		<head>
-			<Title> Online Photo Gallery </Title>
-		</head>
-	</html>
-	<h1>Hippopotamuses</h1>
+<html lang = "en-us">
+<head>
+<Title> Online Photo Gallery </Title>
+</head>
+</html>
+<h1>Hippopotamuses</h1>
 <h4> Image One </h4>
 <img src = "https://c.pxhere.com/photos/e7/43/hippos_fauna_family_mother_and_son-993518.jpg!d" width = "400" Height = "350"/>
 <h4> Image Two : (Photographer: Mahmet Turgut Kirkgoz) </h4>
