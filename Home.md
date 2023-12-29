@@ -1,7 +1,6 @@
 <!Doctype html>
 <html lang = "en-us">
 <head>
-<Title> Online Photo Gallery </Title>
 </head>
 </html>
 <h1>Hippopotamuses</h1>
